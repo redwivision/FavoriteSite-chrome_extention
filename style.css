@@ -1,0 +1,117 @@
+body {
+  /* Use a common system font stack for a native feel */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+  font-size: 14px;
+  padding: 15px;
+  margin: 0;
+  background-color: #f4f4f4;
+  /* A good width for a browser action popup */
+  min-width: 250px;
+}
+
+#input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-sizing: border-box; /* Ensures padding doesn't affect the total width */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.button-container {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+#saveBtn {
+  width: 100%;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.15s ease-in-out;
+}
+
+#saveBtn:hover {
+  background-color: #0056b3;
+}
+
+#saveBtn:active {
+  background-color: #004a99;
+}
+
+#tab-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.15s ease-in-out;
+}
+
+#tab-btn:hover {
+  background-color: #218838;
+}
+
+
+#delete-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #fff;
+  color: #c82333;
+  border: 1px solid #c82333;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.15s ease-in-out;
+}
+
+#delete-btn:hover {
+  background-color: #c82333;
+  color: #fff;
+}
+
+/* List Styles */
+#UL {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  border-radius: 4px;
+  overflow: hidden; /* Ensures child corners are clipped by the parent's border-radius */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+#UL li {
+  background-color: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+#UL li:last-child {
+  border-bottom: none;
+}
+
+#UL li a {
+  display: block;
+  padding: 10px 12px;
+  color: #007bff;
+  text-decoration: none;
+  transition: background-color 0.15s ease-in-out;
+}
+
+#UL li a:hover {
+  background-color: #f8f9fa;
+}
